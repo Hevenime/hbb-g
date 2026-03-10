@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hover Image Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Hover Image Preview</h1>
+
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div class="thumbnails">
+        <img src="https://picsum.photos/id/1011/150/150" alt="Mountain" class="thumbnail" onmouseover="upDate(this)"
+            onmouseout="undo()">
+        <img src="https://picsum.photos/id/1012/150/150" alt="Beach" class="thumbnail" onmouseover="upDate(this)"
+            onmouseout="undo()">
+        <img src="https://picsum.photos/id/1013/150/150" alt="Forest" class="thumbnail" onmouseover="upDate(this)"
+            onmouseout="undo()">
+        <img src="https://picsum.photos/id/1015/150/150" alt="City" class="thumbnail" onmouseover="upDate(this)"
+            onmouseout="undo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
